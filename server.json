@@ -1,0 +1,22 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.getancor/ancor-os",
+  "description": "Agency projects, tasks, time, invoices, capacity and live job margin from Ancor OS.",
+  "title": "Ancor OS",
+  "version": "1.0.0",
+  "websiteUrl": "https://getancor.com/integrations",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://getancor.com/api/mcp",
+      "headers": [
+        {
+          "description": "Bearer followed by an Ancor API key (ak_...) from your workspace; switched on per agency on request",
+          "isRequired": true,
+          "isSecret": true,
+          "name": "Authorization"
+        }
+      ]
+    }
+  ]
+}

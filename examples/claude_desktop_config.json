@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "ancor": {
+      "command": "npx",
+      "args": [
+        "mcp-remote",
+        "https://getancor.com/api/mcp",
+        "--header",
+        "Authorization: Bearer ${ANCOR_API_KEY}"
+      ],
+      "env": {
+        "ANCOR_API_KEY": "YOUR_ANCOR_API_KEY"
+      }
+    }
+  }
+}

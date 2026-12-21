@@ -1,0 +1,19 @@
+{
+  "inputs": [
+    {
+      "type": "promptString",
+      "id": "ancor-api-key",
+      "description": "Ancor API key",
+      "password": true
+    }
+  ],
+  "servers": {
+    "ancor": {
+      "type": "http",
+      "url": "https://getancor.com/api/mcp",
+      "headers": {
+        "Authorization": "Bearer ${input:ancor-api-key}"
+      }
+    }
+  }
+}

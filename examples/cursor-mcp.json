@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "ancor": {
+      "url": "https://getancor.com/api/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_ANCOR_API_KEY"
+      }
+    }
+  }
+}
